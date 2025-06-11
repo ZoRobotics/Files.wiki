@@ -48,6 +48,5 @@ Node staking thresholds, reward models, and consensus slots will be published al
 - Launch will include installation scripts, Docker support, and sync keys  
 - Vector region distribution and cluster slot caps will apply
 
-→ For updates, follow [@zorotechnologies](https://twitter.com/zorotechnologies)  
-→ Join [Community Chat](https://t.me/zorocommunitychat)  
-```
+→ Learn more in [ZORO Token](./ZORO-Token)  
+→ Back to [AI-on-Chain](./AI-on-Chain)
