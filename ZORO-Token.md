@@ -17,7 +17,7 @@ ZORO is already integrated into the protocol stack and required for:
 | **Task Launch**     | Deploy annotation or validation tasks to the contributor network            |
 | **Premium Access**  | Enable advanced model features and project-bound agents                     |
 | **Level Upgrade**   | Pay to qualify for skill tiers and governance roles                         |
-| **Token Locking**   | Time-locked access to restricted modules, datasets, or governance votes      |
+| **Token Locking**   | Time-locked access to restricted modules, datasets, or governance votes     |
 
 ZORO connects users, data, and intelligence into a seamless economy for decentralized machine learning. Each interaction is metered, verified, and gated through tokens.
 
@@ -27,13 +27,13 @@ ZORO connects users, data, and intelligence into a seamless economy for decentra
 
 The native **ZORO blockchain** will introduce a new class of token-bound functionality through direct smart contract logic. This will include:
 
-| On-Chain Role             | Description                                                              |
-|---------------------------|---------------------------------------------------------------------------|
-| **Data Commit Fee**       | Pay gas in ZORO to write vector memory, annotations, or agent metadata    |
-| **Profile Publication**   | Publicly publish encrypted meta-profiles for permissioned reuse            |
-| **Agent State Sync**      | Anchor long-lived agent behavior via zkProof into chain memory             |
-| **Validator Staking**     | Stake ZORO to access task arbitration and DAO-driven scoring               |
-| **Protocol Storage Access** | Access permanent metadata via Pinata+IPFS using ZORO token triggers     |
+| On-Chain Role               | Description                                                              |
+|-----------------------------|---------------------------------------------------------------------------|
+| **Data Commit Fee**         | Pay gas in ZORO to write vector memory, annotations, or agent metadata    |
+| **Profile Publication**     | Publicly publish encrypted meta-profiles for permissioned reuse            |
+| **Agent State Sync**        | Anchor long-lived agent behavior via zkProof into chain memory             |
+| **Validator Staking**       | Stake ZORO to access task arbitration and DAO-driven scoring               |
+| **Protocol Storage Access** | Access permanent metadata via Pinata+IPFS using ZORO token triggers        |
 
 This will transform ZORO from a transactional utility into a full **intelligence gas layer** — powering not just computation, but memory, sync, permission, and validation.
 
@@ -48,6 +48,6 @@ ZORO is not an abstract token — it is a programmable access mechanism across:
 - On-chain publishing and governance  
 - Developer automation and Web3 memory sync
 
-→ [See Pricing Details](./Pricing)  
-→ [Learn About AI-on-Chain](./AI-on-Chain)  
-→ [Explore Agent Logic](./AI-Agent-Creation)
+→ [AI-on-Chain](./AI-on-Chain)  
+→ [AI Agent Creation](./AI-Agent-Creation)  
+→ [Inference API & SDK](./SDK-and-API)
