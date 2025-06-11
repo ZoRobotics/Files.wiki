@@ -8,11 +8,6 @@ The ZoRo Inference API allows developers to interact with wallet-bound AI agents
 
 ## 🌐 API Access
 
-**Base URL (Testnet Preview):**
-```
-https://gateway.zoro.org/v1
-```
-
 **Authentication:**  
 All requests must include a bearer token derived from a wallet signature or API key. Token-based metering is enforced per call.
 
