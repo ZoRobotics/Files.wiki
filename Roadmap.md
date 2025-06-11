@@ -59,6 +59,6 @@ ZoRobotics is building the foundational infrastructure for on-chain AI — where
 
 > ZoRo will become the verifiable intelligence layer for physical systems, intelligent agents, and distributed AI networks — secured by cryptography, validated by community, and powered by real-world data.
 
-→ [Explore AI-on-Chain](./AI-on-Chain)  
+→ [AI-on-Chain](./AI-on-Chain)  
 → [Run a Node](./Run-a-Node)  
-→ [Learn About ZORO Token](./ZORO-Token)
+→ [ZORO Token](./ZORO-Token)
