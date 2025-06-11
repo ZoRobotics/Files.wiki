@@ -42,5 +42,5 @@ The model is deployed not as a monolithic endpoint but as a modular service with
 
 ZoRobotics maintains full control of the LLM pipeline — from fine-tuning cycles and prompt engineering to memory sync strategies and knowledge distillation from on-chain or user-generated input. The architecture ensures alignment between scalable inference, decentralized data input, and Web3-native identity models.
 
-→ Continue to [AI-on-Chain](./AI-on-Chain) for details on zero-knowledge sync and memory proofs.  
-→ Learn how to build your own [AI Agent](./AI-Agent-Creation) inside this infrastructure.
+→ Learn more in [AI-on-Chain](./AI-on-Chain)  
+→ Continue with [AI Agent Creation](./AI-Agent-Creation)
