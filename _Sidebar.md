@@ -1,14 +1,33 @@
-# ZoRo AI Docs
+# 📘 ZORO AI DOCS
 
-- [🏠 Welcome](./Home)
-- [🧠 LLM Architecture](./LLM-Architecture)
-- [🔗 AI-on-Chain](./AI-on-Chain)
-- [🤖 AI Agent Creation](./AI-Agent-Creation)
-- [🧬 Physical AI Streams](./Use-Cases)
-- [💬 Inference API & SDK](./SDK-and-API)
-- [🪙 ZORO Token Utility](./ZORO-Token)
-- [🛰 Run a Node](./Run-a-Node)
-- [📦 Dataset Annotation & Quality](./Annotation-Validation)
-- [📜 DAO & Arbitration Logic](./DAO-Validation)
-- [📈 Roadmap & Milestones](./Roadmap)
-- [📚 Full Index](./Full-Index)
+&nbsp;  
+[🏠 Welcome](./Home)  
+*Overview of the ZoRo protocol*
+
+&nbsp;  
+[🧠 LLM Architecture](./LLM-Architecture)  
+*Model structure and learning logic*
+
+&nbsp;  
+[🔗 AI-on-Chain](./AI-on-Chain)  
+*Encrypted memory, profiles, zk-sync*
+
+&nbsp;  
+[🤖 AI Agent Creation](./AI-Agent-Creation)  
+*How agents are built, stored, and evolve*
+
+&nbsp;  
+[💬 SDK and API](./SDK-and-API)  
+*Connect, prompt, retrieve — developer tools*
+
+&nbsp;  
+[🪙 ZORO Token](./ZORO-Token)  
+*Access, usage fees, subscription mechanics*
+
+&nbsp;  
+[🛰 Run a Node](./Run-a-Node)  
+*Sync, validate, stake, and serve inference*
+
+&nbsp;  
+[🛣️ Roadmap](./Roadmap)  
+*Deployment plan and upcoming milestones*
