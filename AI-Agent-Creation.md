@@ -1,70 +1,100 @@
-# 🤖 AI Agent Creation — Deploy Stateful Intelligence with ZoRo
+# 🤖 AI Agent Creation — Principles and Advantages
 
-ZoRo enables the creation of persistent, composable AI agents through a standardized API interface backed by the native ZoRobotics LLM stack. These agents are not stateless chatbots — they operate as **wallet-bound, memory-rich digital entities**, capable of evolving over time, accessing user-specific data, syncing inference across sessions, and interacting with verified training inputs from decentralized sources.
-
-Any developer, team, or product can create and run an AI Agent on top of the ZoRo infrastructure using authenticated API calls and paying in **ZORO tokens** for each invocation. Agents inherit structured memory from the chain, gain access to Web3 primitives, and benefit from real-time retrieval of on-chain and project-trained datasets — all within a zk-validated execution environment.
+ZoRo Agents are persistent, wallet-native AI entities powered by the **zoro-ai-v1** model. Each agent operates on encrypted memory, Web3 data, and DAO-approved datasets, enabling verifiable, contextual behavior across chains, interfaces, and sessions. Unlike conventional agent frameworks, ZoRo provides a decentralized, cost-efficient, and intelligence-aligned environment built for Web3-native AI applications.
 
 ---
 
-## ⚙ How Agent Creation Works
+## 📐 Core Principles of Agent Architecture
 
-Agents are instantiated via the **ZoRo Inference API**, using:
+The ZoRo Agent framework is not a tool for launching static LLM bots. It is a protocol-level infrastructure for **lifelong digital intelligence**, where every agent:
 
-- A unique wallet address (or contract-bound identity)
-- A ZORO token balance (to activate agent access and pay for API usage)
-- Optional memory initialization (context, vector embeddings, prior sessions)
-- Defined access scope (private, public, permissioned to specific projects)
+- Is cryptographically bound to a wallet address (EOA or smart wallet)
+- Accumulates private and public memory across time, sessions, and interfaces
+- Has the right to operate using Web3-native permissions and signature-based logic
+- Can be verified, cloned, permissioned, paused, or delegated by its owner
+- Learns from user behavior, project taskflows, and biometric input streams (optional)
+- Pays for its own operation (inference, memory, sync) using programmable tokens (ZORO)
 
-Each API call to the agent layer can include:
-
-- A prompt, instruction, or session context  
-- A task type (chat, retrieval, classification, etc.)  
-- References to user meta-profile memory slots  
-- Realtime biometric or behavioral input from Physical AI devices  
-- Web3 transaction state or contract-linked metadata
-
-Agents can be run as:
-- Frontend assistants (via app, browser, CLI, Telegram)
-- Embedded microservices (backend agents for dApps)
-- Delegated actors (wallet-bound bots reacting to on-chain events)
-- Multi-user copilots (trained on DAO/project-specific data)
+Agents are defined not by prompt engineering, but by **identity + memory + behavior scope** — giving developers the ability to define intelligence not as a product, but as an evolving, composable function on-chain.
 
 ---
 
-## 🔑 Why It Matters
+## 🧠 Agent Composition
 
-ZoRo Agents don’t operate in isolation. They:
-- Inherit **encrypted memory** from every interaction  
-- Operate across **wallet sessions** and devices  
-- Query structured data from **ZK-verified** annotation pipelines  
-- Access models **trained in the ZoRo ecosystem** on real-world project data  
-- React to **Web3 events**, role permissions, DAO logic, and signature proofs
+Each agent instance in ZoRo is structured as follows:
 
-This enables the creation of highly contextual, permissioned, and evolving intelligence — far beyond what traditional APIs or isolated LLM instances allow.
+### 1. **Identity Layer**
+- Wallet address (user, team, DAO)
+- Optional alias, handle, or namespace
+- Session routing via wallet signature
+
+### 2. **Model Binding**
+- Current: `zoro-ai-v1` (custom fine-tuned LLaMA variant)
+- Automatically connected to the agent’s memory vector space
+- Future versions will allow multi-model switching or delegation
+
+### 3. **Memory Graph**
+- Chat history  
+- Task completions  
+- On-chain event reactions  
+- Biometric sequences  
+- Project-specific interactions  
+- Stored using zk-encrypted slots in on-chain meta-profile
+
+### 4. **Access Logic**
+- Who can query the agent  
+- Who can write to its memory  
+- Whether memory is public/private/DAO-visible  
+- Enforced by on-chain access policy and wallet signature verification
 
 ---
 
-## 🪙 Agent Access & Token Logic
+## 🧩 Use Cases
 
-Each agent invocation requires a payment in the native **ZORO token**, covering:
-
-- Inference costs  
-- Memory sync operations  
-- Profile access lookups  
-- API bandwidth and compute allocation
-
-A **subscription tier (20 ZORO/month)** unlocks persistent access, while advanced usage tiers allow expanded memory limits, agent customization, and delegated inference execution.
-
-→ Full breakdown in [ZORO Token Utility](./ZORO-Token)
+| Use Case                        | Description                                                                 |
+|---------------------------------|-----------------------------------------------------------------------------|
+| **Personal On-Chain Assistant** | Summarizes voting, proposals, transactions, staking, NFT activity          |
+| **Project-Scoped Agent**        | Ingests contributor data, annotation tasks, docs; answers questions        |
+| **Biometric Companion**         | Learns from physical data — sleep, motion, glucose; delivers insight       |
+| **Cross-App AI**                | Telegram bot + Web + Mobile, all with memory continuity                    |
+| **Data Curation Agent**         | Operates on training tasks, validates or routes content for model learning |
+| **Community Tooling**           | Answers based on DAO history, docs, metrics, and governance logic          |
 
 ---
 
-## 🧬 What You Can Build
+## 📊 Why Build on ZoRo vs Other Platforms?
 
-- Wallet-native assistants for DeFi, NFTs, governance, or trading  
-- Data agents trained on your project’s own taskflows inside ZoRo  
-- AI bots that auto-sync across multiple users and adapt based on on-chain behavior  
-- Interfaces that blend Web3 logic, real-time signals, and dynamic AI reasoning
+ZoRo is the only system where agent memory, logic, and behavior are native to the chain — not externalized or stored off-session.
 
-→ To integrate with inference tools and SDKs, continue to [SDK and API](./SDK-and-API)  
-→ To understand the memory sync system, see [AI-on-Chain](./AI-on-Chain)
+| Feature                              | ZoRo AI                         | Open Source / Other AI APIs       |
+|--------------------------------------|----------------------------------|-----------------------------------|
+| **Identity Layer**                  | Wallet-bound agents              | Stateless sessions                |
+| **Encrypted Memory**                | On-chain, zk-attested            | Volatile or off-session context   |
+| **Data Ownership**                  | User-signed, permissioned        | Hosted by platform provider       |
+| **Web3 Payment Integration**        | Native ZORO token logic          | None / fiat gateways              |
+| **Custom Knowledge Base**          | Web3+biometric+DAO datasets      | General web-scraped corpora       |
+| **Model Adaptation**               | Fine-tuned for wallet/Web3 logic | General-purpose LLMs              |
+| **Open Agent Interoperability**     | Shared memory + API + project ID | Isolated models and accounts      |
+| **Cost per 1K tokens**              | ~$0.0001 (in ZORO)               | $0.002–$0.03 (OpenAI/HuggingFace) |
+| **Deployment Flexibility**          | Web, mobile, CLI, Telegram       | Mostly web or cloud-bound         |
+| **Training Feedback Loop**          | DAO + contributor-driven         | Closed fine-tune cycle            |
+
+---
+
+## 🪙 Token-Powered Access
+
+Every agent action is tokenized using **ZORO**:
+
+- **Per-call inference**: 0.0001 ZORO per generated token  
+- **Memory usage**: Billed based on context depth and payload  
+- **Subscription**: 20 ZORO/month unlocks persistent memory and reduced costs
+
+→ [ZORO Token](./ZORO-Token)
+
+---
+
+## 🔗 Next Steps
+
+→ [AI-on-Chain](./AI-on-Chain)  
+→ [Inference API & SDK](./SDK-and-API)  
+→ [Run a Node](./Run-a-Node)
