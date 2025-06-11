@@ -89,13 +89,12 @@ Every agent action is tokenized using **ZORO**:
 - **Memory usage**: Billed based on context depth and payload  
 - **Subscription**: 20 ZORO/month unlocks persistent memory and reduced costs
 
-→ [Full Token Utility](./ZORO-Token)  
-→ [Pricing Breakdown](./Pricing)
+→ [ZORO Token](./ZORO-Token)
 
 ---
 
 ## 🔗 Next Steps
 
-→ [AI-on-Chain](./AI-on-Chain) — How memory and access work  
-→ [Inference API](./SDK-and-API) — Programmatic interaction with agents  
-→ [Run a Node](./Run-a-Node) — Serve inference and host agent logic
+→ [AI-on-Chain](./AI-on-Chain)  
+→ [Inference API & SDK](./SDK-and-API)  
+→ [Run a Node](./Run-a-Node)
