@@ -2,19 +2,23 @@
 
 The ZoRo Inference API allows developers to interact with wallet-bound AI agents, query the ZoRobotics LLM, and retrieve contextual, memory-linked responses across Web3 applications. It exposes a ChatGPT-style interface with structured endpoints, permission logic, and token-based access control — all powered by the native ZoRo infrastructure.
 
-**API access is currently in private testing.** Public endpoints will become available after protocol-level integration with agent memory and token-based authentication is finalized.
+> ⚠️ **API access is currently in private testing.** Public endpoints will become available after protocol-level integration with agent memory and token-based authentication is finalized.
 
-API Base URL (testnet preview):  
+---
+
+## 🌐 API Access
+
+**Base URL (Testnet Preview):**
 ```
 https://gateway.zoro.org/v1
 ```
 
-Authorization:  
-All requests must include a valid bearer token derived from a wallet signature or API key. ZORO tokens are consumed per request unless a subscription is active.
+**Authentication:**  
+All requests must include a bearer token derived from a wallet signature or API key. Token-based metering is enforced per call.
 
 ---
 
-## 🔐 Authentication
+## 🔐 Authentication Flow
 
 ```http
 POST /auth
@@ -38,17 +42,15 @@ POST /auth
 }
 ```
 
-Use this token as a Bearer in all subsequent requests.
+Use this token as a Bearer header in all subsequent requests.
 
 ---
 
-## 🧠 Chat Completion
+## 🧠 Chat Completion Endpoint
 
 ```http
 POST /chat
 ```
-
-### Request Body
 
 ```json
 {
@@ -61,62 +63,18 @@ POST /chat
 }
 ```
 
-### Response
-
-```json
-{
-  "reply": "You can connect your wallet via Web3Modal on zoro.org or using a signature in the API.",
-  "agent_state": {
-    "memory_token_used": true,
-    "context_score": 0.91
-  }
-}
-```
+Returns:
+- AI-generated reply  
+- Context weight and memory trace metadata  
+- Billed ZORO cost and token usage per call
 
 ---
 
-## ⚙ Memory Retrieval
-
-```http
-POST /agent/memory
-```
-
-### Request Body
-
-```json
-{
-  "agent_id": "0xYourWallet",
-  "query": "latest inference session",
-  "filters": {
-    "type": "chat",
-    "since": "2024-01-01"
-  }
-}
-```
-
-### Response
-
-```json
-{
-  "matches": [
-    {
-      "id": "session_xyz",
-      "content": "You last asked about zkSync integration...",
-      "timestamp": "2024-03-19T18:23:10Z"
-    }
-  ]
-}
-```
-
----
-
-## 🛰️ Run Inference (Custom Model)
+## 🛰️ Run Inference (Standalone Model Call)
 
 ```http
 POST /inference
 ```
-
-### Request Body
 
 ```json
 {
@@ -129,15 +87,31 @@ POST /inference
 }
 ```
 
-### Response
+Returns:
+- Generated result  
+- Tokens consumed  
+- ZORO fee for execution
+
+---
+
+## ⚙ Memory Retrieval (Agent History)
+
+```http
+POST /agent/memory
+```
 
 ```json
 {
-  "result": "The latest DAO proposal requests validator rewards adjustment to 15%...",
-  "tokens_used": 85,
-  "zoro_cost": 0.0085
+  "agent_id": "0xYourWallet",
+  "query": "latest inference session",
+  "filters": {
+    "type": "chat",
+    "since": "2024-01-01"
+  }
 }
 ```
+
+Returns memory entries from agent profile (encrypted unless public).
 
 ---
 
@@ -147,11 +121,7 @@ POST /inference
 POST /context/web3
 ```
 
-### Purpose
-
-Inject on-chain events, roles, balances, or transaction state into the current agent context.
-
-### Example
+Used to dynamically inject on-chain state into agent behavior.
 
 ```json
 {
@@ -164,41 +134,56 @@ Inject on-chain events, roles, balances, or transaction state into the current a
 
 ---
 
-## 🪙 Billing & Token Usage
+## 🪙 Token Billing Model
 
-Each API call consumes **ZORO tokens** based on the type of request, memory depth, and compute weight.  
-The default cost per unit is:  
-```
-1 API request = 0.0001 ZORO per token generated
-```
+All API calls are priced using the **ZORO token**, based on the amount of compute used (measured in generated tokens):
 
-For example:
-- Short response (~50 tokens) ≈ 0.005 ZORO  
-- Long memory-linked session (~300 tokens) ≈ 0.03 ZORO
+| Call Type          | Billing Formula                        |
+|--------------------|-----------------------------------------|
+| Chat Completion     | `0.0001 ZORO × tokens_generated`        |
+| Memory Fetch        | Flat rate or context-weighted (TBD)     |
+| Custom Inference    | Same as above (token-count basis)       |
+| Context Injection   | No cost (metadata only)                 |
 
-### Subscription Option  
-You can unlock persistent agent access, memory sync, and reduced costs via a flat subscription:
+### Examples:
 
-**20 ZORO / month** → includes base API access, session memory, and agent continuity.
-
-→ [View Pricing Details](./Pricing)  
-→ [See Token Logic](./ZORO-Token)
+- 50-token response ≈ 0.005 ZORO  
+- 300-token session ≈ 0.03 ZORO
 
 ---
 
-## 📦 SDK Access
+## 💼 API Subscription Option
 
-SDKs are currently in closed alpha. Public release will follow stabilization of agent routing, memory layers, and role-based access control.
+To reduce operational costs and unlock memory persistence:
 
-Planned SDKs:
-- TypeScript (`@zoro-ai/sdk`)
-- Python (`zoro_sdk`)
-- Node.js
+**20 ZORO / month subscription** includes:
+- Unlimited basic chat agent access  
+- Persistent session memory and history  
+- Reduced per-token billing rate  
+- Access to advanced context modes
 
-SDKs will provide:
+---
+
+## 📦 SDK Support
+
+SDKs are currently in closed alpha. Public packages will be available upon mainnet launch.
+
+**Planned SDKs:**
+- TypeScript (`@zoro-ai/sdk`)  
+- Python (`zoro_sdk`)  
+- Node.js (Native wrapper)
+
+Features:
 - Wallet signature auth  
-- Memory-enhanced prompts  
-- Persistent session and agent interfaces
+- Agent session management  
+- Memory fetch and context replay  
+- Auto-billing and ZORO tracking
 
-→ Continue to [AI Agent Creation](./AI-Agent-Creation)  
-→ Learn how memory is stored via [AI-on-Chain](./AI-on-Chain)
+---
+
+## 🔗 Related
+
+→ [AI Agent Creation](./AI-Agent-Creation)  
+→ [AI-on-Chain](./AI-on-Chain)  
+→ [ZORO Token](./ZORO-Token)  
+→ [Run a Node](./Run-a-Node)
