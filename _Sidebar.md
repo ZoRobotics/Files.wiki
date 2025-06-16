@@ -12,6 +12,9 @@
 ### 🤖 [AI Agent Creation](./AI-Agent-Creation)  
 **How agents are built, stored, and evolve**
 
+### 💬 [Zoro AI Chat](./Zoro-AI)  
+**Wallet-based chat with LLM + memory**
+
 ### 💬 [SDK and API](./SDK-and-API)  
 **Connect, prompt, retrieve — developer tools**
 
