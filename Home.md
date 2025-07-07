@@ -25,7 +25,7 @@ Interactive wallet-based chat interface on top of `zoro-ai-v1` model
 Deploy and subscribe to verified AI agents  
 • Current: **12 agents** across fitness, DeFi, code, trading, research  
 • Built with persistent memory and `/ZORO`-gated access  
-• Subscription: **35 ZORO / month**
+• Subscription: **30 ZORO / month**
 
 ### → [Zoro AI Hub](./Zoro-AI-Hub)  
 Launch AI-native tokens via `/ZORO` pairing  
