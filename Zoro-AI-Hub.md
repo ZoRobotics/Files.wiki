@@ -18,7 +18,7 @@ At the core is **Zoro AI**, a permissioned LLM system with encrypted memory, web
 
 → Access: [ai.zoro.org](https://ai.zoro.org)
 
-In addition, Zoro hosts an **AI Agent Marketplace** — currently featuring **12 deployed agents** across domains like productivity, trading, fitness, and research. Access to all agents is unlocked with a **35 ZORO / month** subscription, allowing use of public or custom logic across interfaces.
+In addition, Zoro hosts an **AI Agent Marketplace** — currently featuring **12 deployed agents** across domains like productivity, trading, fitness, and research. Access to all agents is unlocked with a **30 ZORO / month** subscription, allowing use of public or custom logic across interfaces.
 
 The launch layer — **Zoro AI Hub** — enables any AI project to tokenize logic, usage, or compute through `/ZORO`-paired deployments. Launch types include:
 
