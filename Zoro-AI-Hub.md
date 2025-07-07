@@ -1,113 +1,113 @@
 # 🚀 Zoro AI Hub — Digital & Physical AI Monetization Platform on BNB
 
-**Zoro AI Hub** is a decentralized launchpad and liquidity infrastructure built for tokenizing AI Agents, Physical AI devices, and Machine Learning networks. Operating on the **BNB Smart Chain**, Zoro enables scalable, permissionless token deployment — with all tokens launched as `/ZORO` pairs (not BNB), using **ZORO** as the base asset for liquidity and trading.
+**Zoro AI Hub** is the first dedicated **AI launch protocol** on **BNB Smart Chain** — designed to tokenize autonomous agents, physical AI systems, and ML-driven applications through a unified, contract-based infrastructure. It enables permissionless deployment, enforced `/ZORO` pairing, and on-chain liquidity logic for AI-native economies.
 
-Powered by **OKX DEX API** and **PancakeSwap v3**, Zoro AI Hub routes liquidity, manages trading endpoints, and standardizes launch primitives for AI-native economies.
+> ✅ **Powered by OKX DEX API** — routing, market execution, and trading automation  
+> ✅ **Built on PancakeSwap** — as the liquidity foundation for all token pairs  
+> ✅ **Built on BNB Chain** — with custom contracts and modular launch mechanics
 
----
-
-## 🧩 All Tokens Launch as `/ZORO`
-
-Unlike traditional launch platforms that pair against BNB or stablecoins, **Zoro AI Hub uses the ZORO token as the universal pairing asset**. All tokens deployed via the hub — whether through Fair, Genesis, or Standard models — are launched as:
-
-```
-[ AI Token ] / ZORO
-```
-
-This allows shared liquidity, protocol-aligned staking, and routing logic across all agents, devices, and datasets within the ecosystem.
+Zoro AI Hub provides a full-stack environment for capitalizing AI projects — whether launched via community-driven Fair Launch, core-led Genesis tracks, or ecosystem-approved Standard launches — all linked through the ZORO token layer.
 
 ---
 
-## 🛠 Launch Types
+## 💠 Zoro AI Monetization Layer
 
-Zoro AI Hub supports three launch paths — depending on the maturity of the project and tokenomics structure.
+**Zoro** is a full-cycle infrastructure for AI-native product deployment, access, and capitalization. The ecosystem includes proprietary model access, agent creation, marketplace monetization, and token launch tooling — forming an end-to-end stack for AI teams and autonomous systems.
+
+At the core is **Zoro AI**, a permissioned LLM system with encrypted memory, web search, and file understanding — available via wallet login for **20 ZORO / month**. Users can chat, upload files, and create persistent agents trained on contextual data.
+
+→ Access: [ai.zoro.org](https://ai.zoro.org)
+
+In addition, Zoro hosts an **AI Agent Marketplace** — currently featuring **12 deployed agents** across domains like productivity, trading, fitness, and research. Access to all agents is unlocked with a **35 ZORO / month** subscription, allowing use of public or custom logic across interfaces.
+
+The launch layer — **Zoro AI Hub** — enables any AI project to tokenize logic, usage, or compute through `/ZORO`-paired deployments. Launch types include:
+
+- Fair Launch (bonding curve, permissionless)  
+- Genesis Launch (incubated by Zoro Venture Studio)  
+- Standard Launch (community-approved projects)
+
+Together, these elements position Zoro as a **vertically integrated AI monetization protocol**, from inference and identity to liquidity and tokenized ownership.
 
 ---
 
 ### 1. 🟢 **Standard Launch**
 
-> Designed for AI startups and projects with existing infrastructure
+> Open launch track for projects selected by the Zoro ecosystem
 
-- Token is created and listed directly on PancakeSwap v3  
-- CEX listing (optional) via external partners  
-- Liquidity immediately routed through **OKX DEX API**  
-- Ideal for simple launches without price staging
+- Token created and deployed by the project  
+- Paired with ZORO and listed on PancakeSwap v3  
+- Integrated into hub-wide routing and liquidity infrastructure
 
-**Use cases:**
+**Launch Scope:**
 
-- AI Tokenization  
-- Zoro Grants Participation  
-- Token Launch & Listing
+- Approved by core contributors  
+- Gains visibility in protocol interfaces  
+- Eligible for ecosystem-level tools and grants
 
 ---
 
 ### 2. 🟣 **Genesis Launch**
 
-> End-to-end launch support via Zoro Venture Studio
+> Strategic incubation coordinated by **Zoro Venture Studio**
 
-- Full project incubation and token launch by the Zoro core team  
-- Token listed on PancakeSwap + CEXs  
-- Paired directly as `/ZORO` with deep launch support  
-- Ideal for ecosystem-native startups
+- Full token lifecycle managed by Zoro  
+- Paired with ZORO and deployed across PancakeSwap and external exchanges  
+- Includes token design, architecture, and go-to-market support
 
-**Use cases:**
+**Launch Scope:**
 
-- AI Project Tokenization  
-- Project IDO & Investments  
-- Public Token Launch & Listing
+- Incubated and verified by Zoro  
+- Access to network capital, advisory, and integrations  
+- Receives ecosystem status and long-term positioning
 
 ---
 
 ### 3. 🔵 **Fair Launch**
 
-> Community-first mechanism with bonding and delayed market exposure
+> Community-accessible launch with bonding-based price discovery
 
-- Token launched on Zoro’s internal platform  
-- Uses a **bonding curve allocation mechanism**  
-- Trading locked until liquidity cap or time window is reached  
-- After bonding: liquidity auto-deployed to PancakeSwap  
-- Market routing activated via OKX DEX API
+- Token deployed through internal contract engine  
+- Allocation follows a bonding curve until cap or time limit  
+- Liquidity then migrated to PancakeSwap v3 with `/ZORO` pair active  
+- Trading governed by platform contract logic
 
-**Use cases:**
+#### 📊 Fair Launch Parameters (Default):
 
-- Community-Driven Token Launch  
-- Bonding Curve Allocation Mechanism  
-- PancakeSwap V3 Liquidity Deployment
+| Parameter                     | Value                           |
+|-------------------------------|----------------------------------|
+| **Total Token Supply**        | 1,000,000,000                   |
+| **Initial Price**             | 0.00002 ZORO per token          |
+| **Initial Market Cap / FDV**  | 20,000 ZORO                     |
+| **Bonding Target**            | 100,000 ZORO                    |
+| **Creation Fee**              | 5 ZORO                          |
+| **Trade Commission**          | 0.2% per transaction            |
 
 ---
 
-## 🧠 Use Case Overview
+## 🧠 Monetization Schema
 
-Zoro AI Hub enables any AI-focused project to tokenize compute, data, logic, or validation flows.
+Zoro AI Hub enables tokenization and liquidity formation for:
+
+- **Autonomous AI Agents** — identity-linked model logic  
+- **Physical AI Devices** — biometric + real-world data applications  
+- **AI & Big Data Systems** — access gating, annotation, compute billing
+
+All tokens use `/ZORO` pairing and are routed through integrated OKX DEX infrastructure.
 
 ![Zoro AI Monetization Flow](https://github.com/user-attachments/assets/8ccb3a23-cdc5-4321-9898-848d4de942fe)
 
-**Zoro AI Monetization Flow:**  
-→ AI Agents  
-→ Physical AI & Devices  
-→ AI & Big Data Projects  
-All connected through `/ZORO`-paired token launches with OKX DEX routing and PancakeSwap liquidity.
-
-Applications include:
-
-- Monetizing biometric AI agents  
-- Streaming tokenized access to inference or datasets  
-- Creating logic-driven DAO assets for model governance  
-- Enabling data+hardware coordination via /ZORO liquidity
-
 ---
 
-## ⚙ Technical Infrastructure
+## ⚙ Protocol Infrastructure Summary
 
-| Layer                    | Implementation Details                                 |
-|--------------------------|--------------------------------------------------------|
-| **Network**              | BNB Smart Chain                                        |
-| **Base DEX**             | PancakeSwap v3                                         |
-| **Routing & Market Data**| OKX DEX SDK + REST & WebSocket API                     |
-| **Token Standard**       | BEP-20, proxy-initialized, `/ZORO` pairing enforced    |
-| **Liquidity Logic**      | Internal router (Fair Launch) or external LPs (Standard/Genesis) |
-
-All trade execution, token tracking, and LP flow analysis are powered by **on-chain contracts + off-chain OKX routing**.
+| Component              | Description                                             |
+|------------------------|---------------------------------------------------------|
+| **Network**            | BNB Smart Chain                                         |
+| **Base DEX**           | PancakeSwap v3                                          |
+| **Routing API**        | OKX DEX SDK + WebSocket/REST                            |
+| **Pairing Standard**   | `/ZORO` enforced across all launches                    |
+| **Launch Logic**       | Standard, Genesis, or Bonding-based (Fair Launch)       |
+| **Trade Commission**   | 0.2% per transaction                                    |
 
 ---
 
