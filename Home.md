@@ -1,66 +1,84 @@
-# Welcome to ZORO AI
+# 🧠 Welcome to ZORO AI — First AI Monetization Layer on BNB
 
-ZoRo AI is a Native, ZK-powered AI infrastructure that transforms the blockchain into a verifiable memory layer for intelligent systems, model execution, and autonomous agents. Built by [ZoRobotics Technologies](https://www.zoro.org), the protocol introduces a permissioned environment where AI is not stateless or disposable — but persistent, context-aware, and secured by zero-knowledge proofs and DAO validation. Every AI action, from model inference to data submission, is encoded as an on-chain transaction, enabling full traceability, encrypted memory, and cross-platform consistency.
+**ZORO** is a native, zk-validated infrastructure for building, scaling, and monetizing AI-native products — deployed entirely on **BNB Smart Chain**. It combines a proprietary large language model, encrypted memory architecture, agent tooling, token-based access layers, and a full launch stack for AI protocols and applications.
 
-Unlike conventional AI interfaces or off-chain APIs, ZoRo enables direct composition of agent logic using user-consented behavioral data, biometric input from smart devices, and structured task flows governed by protocol logic. Profiles are wallet-bound, sessions are replayable, and model behavior can sync across mobile, desktop, CLI, and IoT contexts. From [www.zoro.org](https://www.zoro.org), developers, contributors, and AI teams can access SDKs, inference APIs, model marketplaces, and DAO tooling — while users interact with agents directly through the [ZoRo App](https://ai.zoro.org). For updates, follow [@zorotechnologies](https://twitter.com/zorotechnologies).
+Built by [ZoRobotics Technologies](https://www.zoro.org), ZORO introduces a permissioned, verifiable AI environment — where agents are persistent, sessions are recoverable, and every AI action is linked to identity, logic, and on-chain memory.
 
----
-
-## 🧠 Core Capabilities
-
-ZoRo AI operates as a full-stack, composable layer for building persistent AI applications. Core primitives include:
-
-- **AI Agents**: Create wallet-native, memory-bound agents that evolve over time  
-- **Chat & Inference**: Access on-chain models with session memory and encrypted user context  
-- **Physical AI**: Stream motion, pulse, glucose, EEG, and sensor data from smart rings and wearables  
-
-All operations are validated via a zero-knowledge proof layer and verified by a multi-party DAO consensus engine. This ensures AI systems maintain verifiability, privacy, and decentralized integrity across all layers of interaction.
+> ✅ **Powered by ZORO Token**  
+> ✅ **Integrated with OKX DEX & PancakeSwap**  
+> ✅ **All assets launched with `/ZORO` pairing**  
+> ✅ **Secured via zkProofs and DAO-based validation**
 
 ---
 
-## 💡 How It Works
+## 🧩 ZORO Ecosystem — What’s Already Live
 
-Each user wallet in ZoRo acts as a persistent identity. Tasks — such as annotation, model feedback, or biometric submission — are distributed through a permissionless engine. Successful contributions are validated by ranked validators and finalized with zk-attested proofs. Agent logic operates on top of this structured memory, enabling:
+ZORO isn’t just a framework — it’s an operational AI monetization protocol with live components:
 
-- Real-time interaction with evolving AI profiles  
-- Integration of biometric context into inference  
-- Reuse of validated sequences for new models or devices  
-- Decentralized arbitration of data quality and task outcomes  
+### → [Zoro AI Chat](./Zoro-AI)  
+Interactive wallet-based chat interface on top of `zoro-ai-v1` model  
+• Upload files, images, documents, or links  
+• Built-in memory and context  
+• Subscription: **20 ZORO / month**
 
-All flows are powered by smart contracts and enforced by reputation-based governance structures.
+### → [AI Agent Marketplace](./AI-Agent-Creation)  
+Deploy and subscribe to verified AI agents  
+• Current: **12 agents** across fitness, DeFi, code, trading, research  
+• Built with persistent memory and `/ZORO`-gated access  
+• Subscription: **35 ZORO / month**
+
+### → [Zoro AI Hub](./Zoro-AI-Hub)  
+Launch AI-native tokens via `/ZORO` pairing  
+• Fair Launch, Genesis, and Standard flows  
+• Bonding curves, LP deployment, OKX routing  
+• Monetize models, devices, annotation loops
 
 ---
 
-## 🔐 Token-Gated Access
+## 🔍 How ZORO Works
 
-The ZORO token is the core access unit across all AI interactions. Subscription to ZoRo's AI services starts at **20 ZORO/month**, unlocking:
+ZORO is powered by a zk-native LLM stack (`zoro-ai-v1`) integrated with a smart contract–driven memory layer and on-chain identity sync:
 
-- Chat and inference session history  
-- Memory fetch and profile-conditioned responses  
-- Model sync, biometric streams, and data subscriptions  
-- Skill tier upgrades and validator permissions  
+- Each wallet acts as a memory-anchored profile  
+- AI agents and users interact through DAO-governed taskflows  
+- Contributions (annotations, biometric input, task completions) are validated through ranked verification  
+- Inference, memory sync, and token flows are encoded as on-chain events
+
+This enables verifiable intelligence — where logic is persistent, transparent, and monetizable.
 
 ---
 
-## 📘 Documentation Index
+## 💡 What Makes It Unique
 
-This GitHub Wiki provides a full breakdown of the ZoRo AI stack. Begin with core architecture or jump into SDK integration, node setup, or token coordination:
+- **LLM Ownership**: ZORO runs its own model — not just a wrapper around OpenAI  
+- **Encrypted Memory**: Agent logic and user data stored on-chain with zk-backed access  
+- **Web3-Native Agents**: Wallet-bound AI with replayable sessions and shared context  
+- **Full-Stack Utility**: Token = subscription, routing, memory, access, launch  
+- **Composable Infra**: Developers access API/SDK, users access apps and agents
 
-- [LLM Architecture](./LLM-Architecture)  
-- [AI-on-Chain](./AI-on-Chain)  
-- [AI Agent Creation](./AI-Agent-Creation)  
-- [Inference API & SDK](./SDK-and-API)  
-- [ZORO Token](./ZORO-Token)  
-- [Run a Node](./Run-a-Node)  
-- [Roadmap](./Roadmap)
+---
+
+## 📚 Navigation
+
+Start building with any of the following:
+
+- [LLM Architecture](./LLM-Architecture) — fine-tuning logic, vector memory, knowledge flow  
+- [Zoro AI Chat](./Zoro-AI) — usage, permissions, and wallet auth  
+- [AI Agent Creation](./AI-Agent-Creation) — how to define agents and launch them  
+- [SDK and API](./SDK-and-API) — connect custom apps and prompt logic  
+- [AI-on-Chain](./AI-on-Chain) — encrypted memory, zkProof, and agent profiles  
+- [ZORO Token](./ZORO-Token) — subscription, API pricing, utility layers  
+- [Zoro AI Monetization Layer](./Zoro-AI-Hub) — launch tokens with `/ZORO` liquidity  
+- [Run a Node](./Run-a-Node) — inference relay, memory sync, staking  
+- [Roadmap](./Roadmap) — upcoming deployments and milestones
 
 ---
 
 ## 🌐 Connect with ZoRo
 
-- Website: [https://www.zoro.org](https://www.zoro.org)  
-- AI Interface: [https://ai.zoro.org](https://ai.zoro.org)  
-- Twitter: [https://twitter.com/zorotechnologies](https://twitter.com/zorotechnologies)  
-- Telegram Channel: [https://t.me/zorotechnology](https://t.me/zorotechnology)  
-- Community Chat: [https://t.me/zorocommunitychat](https://t.me/zorocommunitychat)  
+- Website: [www.zoro.org](https://www.zoro.org)  
+- AI Interface: [ai.zoro.org](https://ai.zoro.org)  
+- Twitter: [@zorotechnologies](https://twitter.com/zorotechnologies)  
+- Telegram Channel: [t.me/zorotechnology](https://t.me/zorotechnology)  
+- Community Chat: [t.me/zorocommunitychat](https://t.me/zorocommunitychat)  
 - Contact: **ai@zoro.org**
