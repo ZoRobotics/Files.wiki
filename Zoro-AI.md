@@ -1,4 +1,4 @@
-# 💬 Zoro AI Chat — Web3-Native Access to LLM Intelligence
+# 💬 Web3-Native Access to LLM Intelligence
 
 **Zoro AI Chat** is a wallet-native interface to the `zoro-ai-v1` model. It allows users to interact with encrypted, persistent AI logic without centralized accounts or fiat payments — fully powered by the ZORO token and smart contract-based subscriptions.
 
