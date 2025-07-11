@@ -1,4 +1,4 @@
-# 🚀 Zoro AI Hub — Digital & Physical AI Monetization Platform on BNB
+# 🚀 Zoro AI Hub — Digital & Physical AI Tokenization Protocol on BNB
 
 **Zoro AI Hub** is the first dedicated **AI launch protocol** on **BNB Smart Chain** — designed to tokenize autonomous agents, physical AI systems, and ML-driven applications through a unified, contract-based infrastructure. It enables permissionless deployment, enforced `/ZORO` pairing, and on-chain liquidity logic for AI-native economies.
 
@@ -94,7 +94,7 @@ Zoro AI Hub enables tokenization and liquidity formation for:
 
 All tokens use `/ZORO` pairing and are routed through integrated OKX DEX infrastructure.
 
-![Zoro AI Monetization Flow](https://github.com/user-attachments/assets/8ccb3a23-cdc5-4321-9898-848d4de942fe)
+<img width="8416" height="7367" alt="Group 2131331192" src="https://github.com/user-attachments/assets/cce162ef-848b-4143-bc6a-4e692834052b" />
 
 ---
 
