@@ -24,7 +24,7 @@
 ### 🛰 [Run a Node](./Run-a-Node)  
 **Sync, validate, stake, and serve inference**
 
-### 🛠️ [Zoro AI Monetization Layer](./Zoro-AI-Hub)  
+### 🛠️ [Launch Hub](./Zoro-AI-Hub)  
 **Launch AI tokens with /ZORO pairing**
 
 ### 🛣️ [Roadmap](./Roadmap)  
