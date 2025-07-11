@@ -1,4 +1,4 @@
-# 🧠 LLM Architecture — ZoRobotics Core Intelligence Stack
+# ZoRobotics Core Intelligence Stack
 
 The foundation of the ZoRo AI platform is a custom large language model stack built and maintained by **ZoRobotics Technologies**. This architecture powers all AI Agent behavior, inference sessions, memory sync operations, and Web3-integrated logic across the ZoRo network.
 
