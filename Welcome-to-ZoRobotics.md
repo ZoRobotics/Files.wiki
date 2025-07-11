@@ -1,4 +1,4 @@
-# 🧠 Welcome to ZORO AI — First AI Monetization Layer on BNB
+# The Protocol to Build & Tokenize AI Solutions
 
 **ZORO** is a native, zk-validated infrastructure for building, scaling, and monetizing AI-native products — deployed entirely on **BNB Smart Chain**. It combines a proprietary large language model, encrypted memory architecture, agent tooling, token-based access layers, and a full launch stack for AI protocols and applications.
 
