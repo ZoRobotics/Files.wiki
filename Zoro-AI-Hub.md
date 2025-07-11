@@ -94,7 +94,7 @@ Zoro AI Hub enables tokenization and liquidity formation for:
 
 All tokens use `/ZORO` pairing and are routed through integrated OKX DEX infrastructure.
 
-<img width="2104" height="1842" alt="Group 2131331192" src="https://github.com/user-attachments/assets/f7a12a16-4775-42d0-9801-ff11661b78f3" />
+![Zoro AI Monetization Flow](https://github.com/user-attachments/assets/f7a12a16-4775-42d0-9801-ff11661b78f3)
 
 ---
 
