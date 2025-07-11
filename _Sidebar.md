@@ -15,7 +15,7 @@
 ### 🔗 [AI-on-Chain](./AI-on-Chain)  
 **Encrypted memory, profiles, zk-sync**
 
-### 💬 [SDK and API](./SDK-and-API)  
+### 💬 [API Docs](./SDK-and-API)  
 **Connect, prompt, retrieve — developer tools**
 
 ### 🪙 [ZORO Token](./ZORO-Token)  
