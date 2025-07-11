@@ -1,4 +1,4 @@
-# 🚀 Zoro AI Hub — Digital & Physical AI Tokenization Protocol on BNB
+# 🚀 Digital & Physical AI Tokenization Protocol on BNB
 
 **Zoro AI Hub** is the first dedicated **AI launch protocol** on **BNB Smart Chain** — designed to tokenize autonomous agents, physical AI systems, and ML-driven applications through a unified, contract-based infrastructure. It enables permissionless deployment, enforced `/ZORO` pairing, and on-chain liquidity logic for AI-native economies.
 
